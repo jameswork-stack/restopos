@@ -1595,6 +1595,14 @@ const handleSubmit = async (e) => {
 
                   </div>
 
+                  <div className="inventory-dine-in-info">
+  <strong>
+    Profit per stock: {Number(product.stock) > 0
+      ? `₱${(Number(product.sellingPrice) - Number(product.productCost) / Number(product.stock)).toFixed(2)}`
+      : "N/A (Out of stock)"}
+  </strong>
+</div>
+
                   <div className="stock-actions">
 
   <button
