@@ -100,6 +100,8 @@ const [dateTo, setDateTo] = useState(today);
       productsSnapshot.forEach((productDoc) => {
         const product = productDoc.data();
 
+        if (product.trackStock === false) return;
+
         // -----------------------------------------
         // STOCK INFORMATION
         // -----------------------------------------
